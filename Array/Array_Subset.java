@@ -1,4 +1,4 @@
-public class Solution {
+public class Array_Subset {
     public boolean isSubset(int a[], int b[]) {
         // Your code here
         Map<Integer , Integer> mp = new HashMap();
